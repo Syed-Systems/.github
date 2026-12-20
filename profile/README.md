@@ -23,7 +23,7 @@
 
 ## What Is Syed Systems?
 
-**Syed Systems** (`https://syedsystems.dev`) is a software, technology, and engineering consultancy based in Dhaka, Bangladesh, operating as the internal technology division of **Syed Monsur Construction Technology & ideas Ltd. (SMCTi)**. Syed Systems builds first-party software products and engineers custom systems across three pillars: **Software Products**, **Engineering Services**, and **Intelligent Systems**—combining deterministic software architecture, applied AI, industrial IoT, and human-in-the-loop automation for businesses, universities, and industrial operations.
+**Syed Systems** (`https://syedsystems.dev`) is a technology, industrial engineering, process optimization, and software consultancy based in Dhaka, Bangladesh, operating as the internal technology division of **Syed Monsur Construction Technology & ideas Ltd. (SMCTi)**. Syed Systems builds first-party software products and engineers custom systems across three pillars: **Software Products**, **Engineering Services**, and **Intelligent Systems**—combining deterministic software architecture, applied AI, industrial IoT, and human-in-the-loop automation for businesses, universities, and industrial operations.
 
 ---
 
@@ -31,7 +31,7 @@
 
 | Product | Category | Status | Public Showcase & Docs | Official Product / Live URL |
 | :--- | :--- | :--- | :--- | :--- |
-| **LogBook** | Offline-first gradebook, attendance & export PWA for university professors | Live (Free & Premium) | [Syed-Systems/logbook-public](https://github.com/Syed-Systems/logbook-public) | [logbook.syedsystems.dev](https://logbook.syedsystems.dev) |
+| **LogBook** | Offline-first gradebook, attendance & export PWA for university professors | Live (Free & Premium — $15/mo) | [Syed-Systems/logbook-public](https://github.com/Syed-Systems/logbook-public) | [logbook.syedsystems.dev](https://logbook.syedsystems.dev) |
 | **Sydlayer** *(SyedLayer)* | Design-safe, Git-backed multi-tenant CMS on Cloudflare Workers, D1 & R2 | Production / Pilot | [Syed-Systems/sydlayer-public](https://github.com/Syed-Systems/sydlayer-public) | [sydlayer.syedsystems.dev](https://sydlayer.syedsystems.dev) |
 | **Vendryx** | Multi-tenant social commerce & COD operating system (Rust + PostgreSQL RLS + Next.js) | Available (Free & Pro) | [Syed-Systems/vendryx-public](https://github.com/Syed-Systems/vendryx-public) · [vendryx-commerce](https://github.com/Syed-Systems/vendryx-commerce) | [getvendryx.com](https://getvendryx.com) · [syedsystems.dev/products/vendryx](https://syedsystems.dev/products/vendryx) |
 | **LogBook Institution** | Multi-tenant university LMS & academic ERP (Go API + Next.js + PostgreSQL RLS) | Active Development | [Syed-Systems/logbook-institution-public](https://github.com/Syed-Systems/logbook-institution-public) | [syed-systems.github.io/products/logbook-institution/](https://syed-systems.github.io/products/logbook-institution/) |
